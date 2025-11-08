@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceLift - Emotion in Motion</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #333;}
+        header {background: #0d1b2a; color: white; padding: 20px; text-align: center;}
+        nav a {color: white; margin: 0 15px; text-decoration: none; font-weight: bold;}
+        .hero {background: url('background.jpg') no-repeat center center/cover; color: white; text-align: center; padding: 100px 20px;}
+        .hero h1 {font-size: 3em;}
+        .section {padding: 60px 20px; text-align: center;}
+        footer {background: #0d1b2a; color: white; text-align: center; padding: 10px 0;}
+        button.lang {position: fixed; top: 10px; right: 10px; background: #415a77; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;}
+    </style>
+</head>
+<body>
+    <button class="lang" onclick="toggleLang()">AR / EN</button>
+    <header>
+        <h1>SpaceLift</h1>
+        <p>Emotion in Motion</p>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Raising Standards in Elevators & Escalators</h1>
+        <p>Supply | Installation | Maintenance | Modernization</p>
+    </div>
+
+    <div class="section">
+        <h2>About SpaceLift</h2>
+        <p>SpaceLift provides premium elevator and escalator solutions designed with precision, safety, and elegance. We deliver seamless vertical transportation experiences to meet the demands of modern architecture.</p>
+    </div>
+
+    <footer>
+        <p>© 2025 SpaceLift. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleLang() {
+            alert("Arabic version will be added soon.");
+        }
+    </script>
+</body>
+</html>
